@@ -34,8 +34,7 @@ def generate_response(human_message: str, session_key: dict):
     for msg, meta in agent.stream({'messages':[HumanMessage(human_message)]}, stream_mode='messages', config=config):
         if meta.get('langgraph_node') == "model":
             yield msg.content
-    # For debugging -> it shows too many input tokens on openrouter (not solved yet)
-    # print(agent.get_state({'configurable': {'thread_id': session_key}}))
+
 
 # # CLI test
 # for i in generate_response(human_message = query, session_key= 'thread_1'):
@@ -44,9 +43,13 @@ def generate_response(human_message: str, session_key: dict):
 '''
     specific requirements -> output structure
 
+    UI theme
+        - new chat button not working
+        - test sessions and how they're saved
     tavily -> gets the result (solved)
     tadawul (rapid), paid api -> check free trial
     apify, paid api (free tier) -> try create custom actor for tadawul : Done ...
+        - get the rest of the info from the company page
     moody's  -> either senthatic or similar actual data 
     
 '''
