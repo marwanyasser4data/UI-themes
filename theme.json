@@ -5,7 +5,7 @@
         "primary_light": "#000000",
         "secondary": "#ffffff",
         "background": "#ffffff",
-        "sidebar": "#4164aa",
+        "sidebar": "#595959",
         "sidebar_text": "#ffffff",
         "text_primary": "#000000",
         "text_secondary": "#000000",
@@ -14,15 +14,15 @@
         "ai_badge_bg": "#00a651",
         "taskbar_icons_color": "#ffffff",
         "app_title_color": "#000000",
-        "header_bar_bg_color": "#1b4297",
-        "widget_bg_color": "#1b4297",
+        "header_bar_bg_color": "#595959",
+        "widget_bg_color": "#595959",
         "widget_border_color": "#ffffff",
         "widget_title_color": "#ffffff",
         "widget_text_color": "#ffffff",
-        "widget_icon_ai": "#0b9663",
-        "widget_icon_chat": "#ffbd2e",
-        "widget_icon_system": "#00a651",
-        "widget_icon_actions": "#ff6b6b"
+        "widget_icon_ai": "#00a7e1",
+        "widget_icon_chat": "#00a7e1",
+        "widget_icon_system": "#00a7e1",
+        "widget_icon_actions": "#00a7e1"
     },
     "opacity": {
         "sidebar": 0,
@@ -32,8 +32,8 @@
     },
     "font": "Cairo",
     "app_name": {
-        "ar": "ALRAJHI BANK",
-        "en": "ALRAJHI BANK"
+        "ar": "بداية للتمويل",
+        "en": "Bidaya Finance"
     },
     "chat_header_title": {
         "ar": "مساعد الذكاء الاصطناعي",
@@ -42,7 +42,7 @@
     "logo": {
         "type": "image",
         "text": "",
-        "url": "/static/uploads/Al-Rajhi.webp"
+        "url": "/static/uploads/f0b9ff8bd74c8fed_BidayaNewLogo.6390124c.png"
     },
-    "background_image": "/static/uploads/720ac5f0fb3c5ca6_Untitled_design_12.jpg"
+    "background_image": "/static/uploads/f3dd52e9f6f48492_ChatGPT_Image_Dec_28_2025_04_26_47_PM.png"
 }
