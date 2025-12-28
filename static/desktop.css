@@ -94,8 +94,8 @@ body {
 }
 
 .header-logo {
-    height: 100px;
-    width: auto;
+    width: 80px;
+    height: 25px;
     object-fit: contain;
     filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.2));
 }
@@ -806,10 +806,11 @@ body {
 }
 
 .logo-image {
-    max-height: 150px;
-    width: auto;
+    width: 80px;
+    height: 25px;
     object-fit: contain;
     filter: drop-shadow(0 4px 15px rgba(0, 0, 0, 0.3));
+    margin: 50px;
 }
 
 .logo-icon {
@@ -933,7 +934,7 @@ body {
 }
 
 .no-history {
-    color: var(--text-secondary);
+    color: White;
     font-size: 0.85rem;
     text-align: center;
     padding: 20px;
@@ -3024,7 +3025,7 @@ body.light-mode .start-menu {
 
 .model-tag {
     padding: 3px 10px;
-    background: linear-gradient(135deg, rgba(102, 126, 234, 0.3), rgba(118, 75, 162, 0.3));
+    background: #005568;
     border-radius: 12px;
     font-size: 0.7rem;
     font-weight: 600;
@@ -3170,7 +3171,7 @@ body.light-mode .start-menu {
 .capability-icon {
     width: 48px;
     height: 48px;
-    background: #5174c2;
+    background: #005568;
     border-radius: 14px;
     display: flex;
     align-items: center;
@@ -3452,7 +3453,7 @@ body.light-mode .start-menu {
     height: 44px;
     border-radius: 14px;
     border: none;
-    background: linear-gradient(135deg, var(--primary), #764ba2);
+    background: #005568;
     color: white;
     cursor: pointer;
     display: flex;
